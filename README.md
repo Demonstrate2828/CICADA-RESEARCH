@@ -67,3 +67,7 @@ Tested gap autocorrelation at lags 1–10 against 1,000 histogram-preserving, ex
 ### EXP-014 — independent RNG cross-check for U86
 
 Re-ran the lag-1..10 gap-ACF scan with a separate JavaScript implementation and SplitMix32 RNG (1,000 histogram-preserving, exact-86-site surrogates using the Round 44 B3 repair structure). Observed lag-1 r=+0.38002; no surrogate reached the observed max-|ACF| across ten lags (add-one scan p=0.001 at 1,000-draw resolution). This reduces concern about an xorshift32-specific artifact, but does not rule out bias shared by the repair procedure. See [report](experiments/EXP-014-u86-independent-rng-check.md) and [script](analysis/verify_u86_splitmix.mjs).
+
+### EXP-015 — direct-token U86 null (no Round 44 repair)
+
+Constructed 300 alternative surrogates preserving the exact 29-rune histogram and exactly 86 non-overlapping doublet blocks, using randomized feasible token ordering rather than Round 44 local-swap repair. The observed max-|ACF| across lags 1–10 was exceeded by 2/300 surrogates (add-one scan p=0.00997). This is exploratory: the greedy sampler is not proven uniform and page boundaries are not preserved. See [report](experiments/EXP-015-u86-direct-token-null.md) and [script](analysis/test_u86_direct_token_null.mjs).
