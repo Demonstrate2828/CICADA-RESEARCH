@@ -62,3 +62,7 @@ assignments_checked=256
 distinct_category_signatures=1
 RESULT: all I/l assignments preserve the four-bin label at each cell.
 ```
+
+## Follow-up after this experiment
+
+On 2026-12-17, EXP-007 cross-checked this project's payload against the later image-adjudicated `payload_resolved.bin`. The bytes match exactly. The upstream Round 19 C1 report adjudicates the disputed cells using image-based glyph matching and measured controls. Therefore the ambiguity discussed here is not an unresolved property of the current canonical payload; EXP-006 remains only an arithmetic reproduction of why the four-bin mapping cannot distinguish I/l.
