@@ -33,9 +33,9 @@ This does **not** prove the 2015 transcription itself is wrong, nor does it prov
 2. Build the rune alphabet from the 29 entries in the Gematria Primus table.
 3. Filter both texts to those runes only.
 4. Normalize only the three aliases listed above.
-5. Compare the resulting strings directly; assert equal length 13,136 and equality at every position.
+5. Run `python analysis/compare_transcriptions.py old.rne current.txt` to reproduce the comparison. The script prints both rune counts and fails at the first differing rune.
 
-No third-party code from either repository is required for this comparison.
+The implementation is in `analysis/compare_transcriptions.py` and uses only the Python standard library. No third-party code from either source repository is required.
 
 ## Consequence for our research
 
