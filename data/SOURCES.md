@@ -49,3 +49,11 @@
 - **Repository:** krisyotam/cicada3301
 - **Pinned repository commit:** ccb069b25cce2cf1aa590ce9bdc88a51715c6a0d
 - **Use:** Direct rune-stream comparison in EXP-003.
+
+## S-007 — Page 33/35 image adjudication and crop method
+- **Report:** https://github.com/Dukotah/cicada3301/blob/master/corpus/B-liber-primus/ADJUDICATION-pages33-35-images.md
+- **Crop script:** https://github.com/Dukotah/cicada3301/blob/master/corpus/B-liber-primus/make_crops.py
+- **Page manifest:** https://github.com/Dukotah/cicada3301/blob/master/corpus/B-liber-primus/PAGES.json
+- **Type:** Secondary research report plus reproducible image-coordinate code.
+- **Use:** Audited in EXP-004. Upstream glyph verdicts are not yet independently re-adjudicated by this project.
+- **Caveat:** Upstream generated crops are gitignored; its report's SHA-1 provenance claims were read but not recomputed in EXP-004.
