@@ -65,3 +65,12 @@
 - **Type:** Community-canonicalized 256-byte interpretation of the LP2 pages 49–51 two-character tables.
 - **Use:** Byte-level checksum/statistics audit in EXP-005.
 - **Caveat:** This project has not yet independently re-read all 256 glyph pairs from primary page scans.
+
+## S-009 — Grid inspector and I/l ambiguity analysis
+- **Grid inspector:** https://cicadanotebook.com/files/grid_inspector_254.html
+- **Cell data:** https://cicadanotebook.com/files/grid_cells_254.json
+- **Session 337 report:** https://cicadanotebook.com/sessions/337.html
+- **Date of cited report:** 2026-11-26.
+- **Type:** Community research notebook with image-cell coordinates, two reader transcriptions, archive readings, and ambiguity notes.
+- **Use:** EXP-006 reproduces the arithmetic invariance of the reported eight I/l ambiguities under a four-bin (64-byte) classification.
+- **Caveat:** This is not a primary Cicada source. EXP-006 does not independently inspect all eight image crops or decide I versus l.
