@@ -123,3 +123,8 @@ Visually inspected all 38 predicted EA line-initial sites against the correspond
 ### EXP-025 — blinded second-reader review kit
 
 Prepared a randomized 76-row review sheet: 38 EXP-022 EA target line starts plus one same-page non-EA control for each, with a separate answer key. A second reader should receive only the blind CSV and record glyph readings/confidence before the key is opened. This is a review instrument, not a completed independent replication. See [instructions](experiments/EXP-025-blinded-ea-review-kit.md), [blind sheet](data/EA-LINE-START-BLIND.csv), and [sealed key](data/EA-LINE-START-KEY.csv).
+
+
+### EXP-026 — blinded review kit integrity
+
+Validated the 76-row blind sheet and separate key against the pinned PAGES.json: 38 EA targets and 38 non-EA same-page controls, unique IDs, correct scan mapping, and exact line/offset agreement. No structural mismatches. This confirms the review instrument is correctly keyed; it does not validate glyph readings. EXP-025 still requires a second reader. See [EXP-026](experiments/EXP-026-blind-review-kit-integrity.md).
