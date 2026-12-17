@@ -20,9 +20,12 @@ Independent, reproducible investigation of the Cicada 3301 puzzles, with emphasi
 - `findings/` — verified results and carefully qualified conclusions.
 - `sources/` — source register and archive notes.
 
-## Current status
+## Current status (2026-12-17)
 
-This repository has just been initialized. No puzzle artifacts have yet been imported and no new cryptographic result is claimed.
+- Source register started with a pinned community corpus and upstream research ledger.
+- EXP-001 independently audited the corpus page boundary and found a mismatch: 12,956 symbols are pages 0–54, while including page 55 gives 13,041.
+- A small standard-library statistics tool is available at `analysis/rune_stats.py`.
+- No plaintext or key has been discovered. The boundary mismatch is a data-quality issue, not a cryptographic solve.
 
 ## First milestones
 
