@@ -74,3 +74,11 @@
 - **Type:** Community research notebook with image-cell coordinates, two reader transcriptions, archive readings, and ambiguity notes.
 - **Use:** EXP-006 reproduces the arithmetic invariance of the reported eight I/l ambiguities under a four-bin (64-byte) classification.
 - **Caveat:** This is not a primary Cicada source. EXP-006 does not independently inspect all eight image crops or decide I versus l.
+
+## S-010 — Round 19 image-adjudicated pp49–51 payload
+- **Binary:** https://github.com/Dukotah/cicada3301/blob/master/liber-primus/analysis/round19/C1/payload_resolved.bin
+- **Adjudication report:** https://github.com/Dukotah/cicada3301/blob/master/liber-primus/analysis/round19/C1/RESULTS.md
+- **Type:** Community image-based glyph adjudication and resolved binary artifact.
+- **Use:** EXP-007 byte-for-byte cross-check of our 256-byte input against the later resolved artifact.
+- **Result:** Exact equality at all 256 positions; SHA-256 `3b9b07d9a26e6d55c432d94d2661fdff3c2b348daed06821f2bdb23184a4b290`.
+- **Caveat:** Secondary research artifact, not an original Cicada-authored explanation.
