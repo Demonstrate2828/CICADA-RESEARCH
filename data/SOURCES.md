@@ -82,3 +82,13 @@
 - **Use:** EXP-007 byte-for-byte cross-check of our 256-byte input against the later resolved artifact.
 - **Result:** Exact equality at all 256 positions; SHA-256 `3b9b07d9a26e6d55c432d94d2661fdff3c2b348daed06821f2bdb23184a4b290`.
 - **Caveat:** Secondary research artifact, not an original Cicada-authored explanation.
+
+## S-011 — LP2 pages 49–51 scans shown by the grid inspector
+- **Page 49:** https://cicadanotebook.com/files/66.jpg
+- **Page 50:** https://cicadanotebook.com/files/67.jpg
+- **Page 51:** https://cicadanotebook.com/files/68.jpg
+- **Cell dataset:** https://cicadanotebook.com/files/grid_cells_254.json
+- **Segmentation notes:** https://cicadanotebook.com/sessions/245.html
+- **Type:** Community-hosted page scans and secondary cell transcription/segmentation notes.
+- **Use:** Limited first-row visual consistency check in EXP-008.
+- **Caveat:** The scans and cell dataset are published by the same notebook; this is not an independent transcription or original-image hash verification.
