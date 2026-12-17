@@ -1,0 +1,37 @@
+# CICADA-RESEARCH
+
+Independent, reproducible investigation of the Cicada 3301 puzzles, with emphasis on the Liber Primus.
+
+## Research principles
+
+- No claim is accepted because an AI, solver, blog, or repository states it.
+- Every result must include the exact input, method, parameters, output, and a reproducible script where practical.
+- Separate **verified facts**, **observations**, **hypotheses**, and **speculation**.
+- Preserve original artifacts unchanged; record source URLs, hashes, and acquisition dates.
+- Negative results are useful only when the tested search space and parameters are documented.
+- Do not describe the puzzle as solved unless an independent verifier can reproduce the plaintext and its validation.
+
+## Workspace
+
+- `data/` — manifests and provenance for source artifacts. Large binary files may be linked rather than duplicated.
+- `liber-primus/` — rune transcription, page references, and page-level notes.
+- `analysis/` — cryptanalysis scripts and notebooks.
+- `experiments/` — reproducible experiment records.
+- `findings/` — verified results and carefully qualified conclusions.
+- `sources/` — source register and archive notes.
+
+## Current status
+
+This repository has just been initialized. No puzzle artifacts have yet been imported and no new cryptographic result is claimed.
+
+## First milestones
+
+1. Build a source manifest for the primary Cicada 3301 materials.
+2. Obtain and hash the Liber Primus page images from a traceable source.
+3. Establish an independently checked rune transcription.
+4. Reproduce selected published results before attempting new attacks.
+5. Record every experiment, including failed approaches, with scripts and parameters.
+
+## Citing this work
+
+When reporting a finding, cite the relevant file, commit, source artifact, and experiment ID. Distinguish an exact reproduction of prior work from an original result.
