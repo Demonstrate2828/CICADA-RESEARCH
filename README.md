@@ -85,3 +85,8 @@ Re-examined the 86 doublet sites within the 55 rune-bearing page segments instea
 ### EXP-018 — page-stratified U86 null
 
 Ran 5,000 page-independent token surrogates, preserving each of the 55 pages' exact rune histogram and exact doublet count. The observed pooled within-page lag-1 correlation is r=-0.04937 (21 pairs), with two-sided absolute-value empirical p=0.89202 under this exploratory null. This does not support a page-local version of the earlier global positive autocorrelation. The sampler is not proven uniform and power is low; see [report](experiments/EXP-018-u86-page-stratified-null.md) and [script](analysis/test_u86_page_stratified_null.mjs).
+
+
+### EXP-019 — rune identity versus within-word position
+
+Tested whether rune identity is associated with initial, interior, final, or singleton-word position across the 55 unsolved rune-bearing pages. The statistic was mutual information, compared against 5,000 page-stratified permutations preserving each page's rune histogram and exact word lengths. Observed MI=0.00420223 bits versus null mean 0.00480311; two-sided add-one p=0.40952. No unusual positional association was detected under this null. This is a narrow negative result, not evidence that the cipher has no structure. See [report](experiments/EXP-019-rune-word-position.md) and [script](analysis/test_rune_word_position.mjs).
