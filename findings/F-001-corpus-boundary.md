@@ -1,12 +1,12 @@
-# F-001 — Page-boundary mismatch in the reference corpus
+# F-001 — Stale page-status metadata in the reference corpus
 
-**Status:** Observed; interpretation unresolved.  
+**Status:** Observed and cross-checked against the upstream inventory.  
 **Experiment:** [EXP-001](../experiments/EXP-001-corpus-boundary.md)
 
-The reference JSON contains 56 records numbered 0–55 plus a final record numbered 56. Records 0–54 contain 12,956 symbols; including record 55 gives 13,041. The upstream statistical script uses `pages[:-2]`, which selects 55 of the 57 rune-bearing segments in the source transcription and therefore excludes the 85-symbol page record 55.
+The reference JSON contains rune-bearing records 0–56. Its metadata and status fields are internally inconsistent: the status field marks every record as unsolved, while the metadata labels the last two records AN END and PARABLE as solved. The page labels in the metadata are one-based; the JSON record IDs are zero-based.
 
-This does not reveal a plaintext or cipher key. It means the population behind the commonly repeated 12,956-symbol statistic is not transparently aligned with the upstream metadata saying pages 0–55 are unsolved.
+Cross-checking the upstream SOLVED-PAGES.json and corpus/INVENTORY.md resolves the count: pages 0–54 are the 12,956-symbol unsolved corpus; the final two records are AN END (85 symbols) and PARABLE (95 symbols). The source statistics script's pages[:-2] selection therefore matches the stated unsolved corpus.
 
-The final record's transliteration begins `PARABLE...` while its JSON status remains `unsolved`, another metadata inconsistency. Page numbering and status must be reconciled against the original image inventory before using aggregate or boundary statistics as evidence.
+This is a data-quality / indexing lesson, not a cryptographic discovery. Our analysis must use the explicit solved-page manifest and not trust the JSON status field by itself.
 
-**Reproduction:** See EXP-001 and `analysis/rune_stats.py`.
+**Reproduction:** See EXP-001 and analysis/rune_stats.py.
