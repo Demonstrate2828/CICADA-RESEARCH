@@ -39,7 +39,7 @@ function makeInitial(seed){
 }
 function getGapACF(labels,pairs){let pos=0,starts=[];for(let i=0;i<labels.length;i++){if(pairs[i])starts.push(pos);pos+=1+pairs[i];}if(pos!==N||starts.length!==K)throw Error("state invariant failed");const gaps=starts.slice(1).map((v,i)=>v-starts[i]);return Array.from({length:LAGS},(_,i)=>acf(gaps,i+1));}
 function runChain(seed,proposals,thin){
- const rng=splitmix(seed),state=makeInitial(seed^0xa5a5a5a5),labels=state.labels,pairs=state.pairs,Nt=labels.length;
+ const rng=splitmix(seed),state=makeInitial(0x5eed0150),labels=state.labels,pairs=state.pairs,Nt=labels.length;
  const originalLabels=labels.slice(),originalPairs=pairs.slice();
  function attempt(i,j){
   const affected=new Set([i-1,i,j-1,j]);
