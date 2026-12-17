@@ -25,6 +25,7 @@ Independent, reproducible investigation of the Cicada 3301 puzzles, with emphasi
 - Source register started with a pinned community corpus and upstream research ledger.
 - EXP-001 cross-checked the 12,956-symbol sample against the upstream inventory: pages 0–54 are unsolved; the final two records are solved pages. The JSON per-record status fields are stale and must not be trusted alone.
 - A small standard-library statistics tool is available at `analysis/rune_stats.py`.
+- EXP-002 records a limited visual spot-check of the first LP2 page image against the transcription; it is not a full independent transcription.
 - No plaintext or key has been discovered. The stale status metadata is a data-quality issue, not a cryptographic solve.
 
 ## First milestones
