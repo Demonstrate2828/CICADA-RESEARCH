@@ -118,3 +118,8 @@ EXP-023 follow-up artifact: [EA line-start audit manifest](data/EA-LINE-START-AU
 ### EXP-024 — complete first-pass EA image audit
 
 Visually inspected all 38 predicted EA line-initial sites against the corresponding scans: 38 matched, no visible mismatches recorded. This was an unblinded first-pass review by the same analyst, not independent second-reader adjudication. No transcription changes were made, so EXP-022 statistics are unchanged. The next validation must use randomized crops and a blinded second reader. See [EXP-024](experiments/EXP-024-complete-ea-image-audit.md) and the [updated audit manifest](data/EA-LINE-START-AUDIT.csv).
+
+
+### EXP-025 — blinded second-reader review kit
+
+Prepared a randomized 76-row review sheet: 38 EXP-022 EA target line starts plus one same-page non-EA control for each, with a separate answer key. A second reader should receive only the blind CSV and record glyph readings/confidence before the key is opened. This is a review instrument, not a completed independent replication. See [instructions](experiments/EXP-025-blinded-ea-review-kit.md), [blind sheet](data/EA-LINE-START-BLIND.csv), and [sealed key](data/EA-LINE-START-KEY.csv).
