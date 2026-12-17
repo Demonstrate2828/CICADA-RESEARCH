@@ -1,15 +1,29 @@
 # Source register
 
-No binary puzzle artifacts have been imported yet.
+## S-001 — Liber Primus machine-readable transcription
+- **URL:** https://github.com/Dukotah/cicada3301/blob/055e8d0ffcdfd777a3c65fbe62699649ed065447/liber-primus/dataset/liber_primus.json
+- **Raw URL:** https://raw.githubusercontent.com/Dukotah/cicada3301/055e8d0ffcdfd777a3c65fbe62699649ed065447/liber-primus/dataset/liber_primus.json
+- **Repository:** Dukotah/cicada3301
+- **Pinned commit:** 055e8d0ffcdfd777a3c65fbe62699649ed065447 (2026-12-15)
+- **Git blob SHA:** 546568eb018d8cbf511376f920ef43dd50f3a20f
+- **Type:** Community transcription / secondary research corpus; not an original Cicada artifact.
+- **Use:** Input to EXP-001. The dataset records rune indices, transliteration, page numbering, and claimed image hashes.
+- **License caution:** The upstream repository's MIT license explicitly excludes underlying Cicada puzzle artifacts and third-party transcriptions from its license grant. This project links to the transcription rather than redistributing it.
+- **Caveat:** Upstream metadata, page records, and statistical scripts show a page-boundary inconsistency documented in `experiments/EXP-001-corpus-boundary.md`.
 
-For every source, record:
-- Title / description
-- Original URL
-- Archive URL, if applicable
-- Retrieval date (UTC)
-- Publisher / repository owner
-- License or redistribution notes
-- SHA-256 of each downloaded artifact
-- Whether the source is primary, archival, or a secondary compilation
+## S-002 — Upstream current research ledger
+- **URL:** https://github.com/Dukotah/cicada3301/blob/055e8d0ffcdfd777a3c65fbe62699649ed065447/liber-primus/ELIMINATION-LEDGER.md
+- **Type:** Secondary cryptanalysis / research claims.
+- **Use:** Read to identify tested approaches and corrections to earlier conclusions.
+- **Important correction:** The ledger explicitly retracts an earlier overstatement of information-theoretic impossibility and uses the narrower “OTP-class” description. Treat its experimental claims as claims to reproduce, not as independent proof.
 
-Do not silently replace files when sources change. Preserve versions and record their hashes.
+## S-003 — Upstream provenance statement
+- **URL:** https://github.com/Dukotah/cicada3301/blob/055e8d0ffcdfd777a3c65fbe62699649ed065447/PROVENANCE.md
+- **Type:** Author-provided provenance and methodology statement.
+- **Use:** Context for the scope of the upstream project's claims. Not independent corroboration.
+
+## Source handling rules
+- Preserve original artifacts unchanged; record source URLs, pinned revisions, and hashes.
+- Distinguish original puzzle artifacts from community transcriptions and analysis.
+- Do not infer a license for puzzle images or transcriptions from the upstream code license.
+- A claim in a solver repository is a lead until independently reproduced.
