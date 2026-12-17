@@ -110,3 +110,6 @@ Followed up EXP-021 by testing all 29 runes at line starts and ends, with family
 ### EXP-023 — visual spot-check of EA line starts
 
 Inspected six high-contribution original page scans (LP2 pages 17, 34, 37, 41, 43, 44; scans 34, 51, 54, 58, 60, 61). The visible line counts agree with the corpus segmentation, and 14 EA line-initial readings across these selected pages visually match the scans. This is partial, outcome-informed image-level corroboration, not an audit of all 38 occurrences or proof of intentional encoding. The canonical rune transcription in the image repository shares community lineage with other transcriptions; only the image reading is a separate check. See [EXP-023](experiments/EXP-023-visual-ea-line-start-audit.md).
+
+
+EXP-023 follow-up artifact: [EA line-start audit manifest](data/EA-LINE-START-AUDIT.csv) lists all 38 occurrences with LP2 page, scan, line number and rune offset; six pages (14 occurrences) are marked visually checked. Rebuild with [the manifest script](analysis/build_ea_line_start_audit.mjs) and the pinned PAGES.json source.
