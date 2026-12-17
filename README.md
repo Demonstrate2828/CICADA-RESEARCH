@@ -23,7 +23,7 @@ Independent, reproducible investigation of the Cicada 3301 puzzles, with emphasi
 ## Current status (2026-12-17)
 
 - Source register started with a pinned community corpus and upstream research ledger.
-- EXP-001 independently audited the corpus page boundary and found a mismatch: 12,956 symbols are pages 0–54, while including page 55 gives 13,041.
+- EXP-001 cross-checked the 12,956-symbol sample against the upstream inventory: pages 0–54 are unsolved; the final two records are solved pages. The JSON per-record status fields are stale and must not be trusted alone.
 - A small standard-library statistics tool is available at `analysis/rune_stats.py`.
 - No plaintext or key has been discovered. The boundary mismatch is a data-quality issue, not a cryptographic solve.
 
