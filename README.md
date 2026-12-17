@@ -55,3 +55,7 @@ When reporting a finding, cite the relevant file, commit, source artifact, and e
 ### EXP-011 — U86 single-change-point scan
 
 Tested whether the U86 doublet-site rate can be summarized by one abrupt transition. A 479-cut scan (minimum segment 500 runes) with 20,000 fixed-seed conditional-uniform site-position surrogates found no significant single changepoint: best cut 4,575, rates 21/4,575 vs 65/8,381, scan-adjusted p=0.40563. This does not explain away EXP-010's gap autocorrelation; it only weakens the simple one-step regime hypothesis. See [report](experiments/EXP-011-u86-change-point-scan.md) and [script](analysis/scan_u86_change_point.py). Null limitation: this diagnostic uses uniform distinct positions, not upstream `site_matched_shuffle`.
+
+### EXP-012 — U86 multiscale block-rate test
+
+Tested fixed rune-block widths 250, 500, 1,000 and 2,000 against 1,000 histogram-preserving, exact-86-site surrogates following Round 44 B3's `site_matched_shuffle` repair logic. No excess block-rate heterogeneity was detected: global scan-adjusted p=0.79021 for maximum standardized block deviation and p=0.36464 for maximum dispersion. This narrows the EXP-010 interpretation: gap-order dependence is present, but coarse fixed-width block counts do not show corresponding rate overdispersion. See [report](experiments/EXP-012-u86-multiscale-rate.md) and [script](analysis/test_u86_multiscale_rate.py). The script requires the upstream rune corpus; its xorshift32 RNG is deterministic but differs from CPython's RNG.
