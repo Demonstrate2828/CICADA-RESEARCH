@@ -58,7 +58,7 @@ Observed block counts:
 
 Global scan-adjusted empirical add-one results:
 
-- Maximum absolute z across widths: **p = 0.79021** (789? exceedances; see script output for exact count).
+- Maximum absolute z across widths: **p = 0.79021** (790 exceedances out of 1,000).
 - Maximum dispersion across widths: **p = 0.36464**.
 - Per-width maximum-z p-values: 250: 0.78322; 500: 0.79121; 1,000: 0.60140; 2,000: 0.72727.
 - Per-width dispersion p-values: 250: 0.37163; 500: 0.33267; 1,000: 0.20679; 2,000: 0.64336.
