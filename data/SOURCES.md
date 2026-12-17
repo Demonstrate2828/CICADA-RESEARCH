@@ -35,3 +35,17 @@
 - **Git blob SHA:** abab573f7a3786f46fe4fab17d5f2dcf2476136b
 - **Type:** Community-hosted copy of a Liber Primus page image; not the original hosting endpoint.
 - **Use:** Limited visual spot-check in EXP-002. Do not treat this one-page check as an independent full transcription.
+
+## S-005 — 2015 rune transcription witness
+- **URL:** https://github.com/resvolver/c1cada/blob/420a2f4d217c550eaf60dbfcab0f405fb919f02c/translation/liber_primus.rne
+- **Repository:** resvolver/c1cada
+- **Commit:** 420a2f4d217c550eaf60dbfcab0f405fb919f02c
+- **GitHub author/committer timestamp:** 2015-01-23T17:56:18Z
+- **Verification caveat:** Commit is unsigned; timestamp is repository metadata, not a trusted timestamp.
+- **Use:** Direct rune-stream comparison in EXP-003.
+
+## S-006 — Current comparison transcription
+- **URL:** https://github.com/krisyotam/cicada3301/blob/ccb069b25cce2cf1aa590ce9bdc88a51715c6a0d/liber-primus/runes-text.txt
+- **Repository:** krisyotam/cicada3301
+- **Pinned repository commit:** ccb069b25cce2cf1aa590ce9bdc88a51715c6a0d
+- **Use:** Direct rune-stream comparison in EXP-003.
