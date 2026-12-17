@@ -57,3 +57,11 @@
 - **Type:** Secondary research report plus reproducible image-coordinate code.
 - **Use:** Audited in EXP-004. Upstream glyph verdicts are not yet independently re-adjudicated by this project.
 - **Caveat:** Upstream generated crops are gitignored; its report's SHA-1 provenance claims were read but not recomputed in EXP-004.
+
+## S-008 — Published pp49–51 base-60 payload
+- **Hex payload:** https://github.com/Dukotah/cicada3301/blob/master/liber-primus/analysis/pp49_51/canon_256.hex
+- **Blob SHA:** faf1b00efab0b26903af20764a1d46e82be43a69
+- **Provenance cross-check:** https://github.com/Wulfic/Cicada3301-Liber_Primus/blob/main/data/canonical/PROVENANCE.md
+- **Type:** Community-canonicalized 256-byte interpretation of the LP2 pages 49–51 two-character tables.
+- **Use:** Byte-level checksum/statistics audit in EXP-005.
+- **Caveat:** This project has not yet independently re-read all 256 glyph pairs from primary page scans.
