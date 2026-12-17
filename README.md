@@ -90,3 +90,8 @@ Ran 5,000 page-independent token surrogates, preserving each of the 55 pages' ex
 ### EXP-019 — rune identity versus within-word position
 
 Tested whether rune identity is associated with initial, interior, final, or singleton-word position across the 55 unsolved rune-bearing pages. The statistic was mutual information, compared against 5,000 page-stratified permutations preserving each page's rune histogram and exact word lengths. Observed MI=0.00420223 bits versus null mean 0.00480311; two-sided add-one p=0.40952. No unusual positional association was detected under this null. This is a narrow negative result, not evidence that the cipher has no structure. See [report](experiments/EXP-019-rune-word-position.md) and [script](analysis/test_rune_word_position.mjs).
+
+
+### EXP-020 — adjacent rune pairs at word boundaries
+
+Tested mutual information between ordered adjacent-rune pair identity and whether the adjacency crosses a word boundary. Across 12,901 pairs on 55 unsolved pages, observed MI=0.05036792 bits versus page-stratified null mean 0.05094539; two-sided add-one p=0.82224 (5,000 permutations preserving each page's rune histogram and word lengths). No unusual boundary-specific pair association was detected under this null. See [report](experiments/EXP-020-rune-boundary-pairs.md) and [script](analysis/test_rune_boundary_pairs.mjs).
