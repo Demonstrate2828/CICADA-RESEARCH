@@ -7,7 +7,7 @@
 - **Corpus blob SHA:** `546568eb018d8cbf511376f920ef43dd50f3a20f`
 - **Retrieval:** GitHub raw/API content, 2026-12-17 UTC.
 - **Method:** Parse JSON `pages[].indices`; concatenate page records by their numeric `page`; calculate symbol count, normalized index of coincidence, adjacent equal-symbol rate, and Shannon entropy. Independent implementation is in `analysis/rune_stats.py`.
-- **Status:** reproduced arithmetic; interpretation/open page-boundary mapping remains unresolved.
+- **Status:** reproduced arithmetic; page mapping reconciled against the upstream solved-page manifest and inventory.
 
 ## Observations
 
