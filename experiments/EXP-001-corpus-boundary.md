@@ -1,7 +1,7 @@
 # EXP-001 — Audit of the published LP2 corpus boundary
 
 - **Date (UTC):** 2026-12-17
-- **Question:** Does the published 12,956-symbol statistical sample match the page range described as unsolved pages 0–55?
+- **Question:** Does the published 12,956-symbol statistical sample match the actual unsolved page range?
 - **Source corpus:** `Dukotah/cicada3301/liber-primus/dataset/liber_primus.json`
 - **Pinned source commit:** `055e8d0ffcdfd777a3c65fbe62699649ed065447` (2026-12-15)
 - **Corpus blob SHA:** `546568eb018d8cbf511376f920ef43dd50f3a20f`
@@ -11,7 +11,7 @@
 
 ## Observations
 
-The dataset has records numbered 0–56. Its metadata says pages 0–55 are unsolved and identifies AN END as page 56 and PARABLE as page 57. But the page records end at 56, and record 56 transliterates to a readable PARABLE opening while its status field still says `unsolved`.
+The JSON has records numbered 0–56. Its metadata says pages 0–55 are unsolved and labels AN END as page 56 and PARABLE as page 57, but those labels are one-based while the JSON page field is zero-based. The current upstream SOLVED-PAGES.json and corpus/INVENTORY.md clarify that pages 0–54 are the 12,956-symbol unsolved corpus; the final two rune-bearing records are AN END (85 symbols) and PARABLE (95 symbols). The JSON status fields are stale: they label those final two solved records as unsolved.
 
 Independent aggregation gives:
 
@@ -24,7 +24,7 @@ The source's `analysis/run_stats.py` constructs `unsolved = [i for p in pages[:-
 
 ## Interpretation
 
-This is a **corpus-boundary / numbering inconsistency**, not a cipher breakthrough. The aggregate statistics remain close to the published values, but the exact population being measured must be resolved before we rely on page-level or boundary-level conclusions.
+The 12,956-symbol sample is **consistent** with the clarified upstream inventory: pages 0–54 are unsolved, and the final two records are solved pages. The problem is stale metadata in the JSON (status and ambiguous zero-/one-based page labels), not a demonstrated error in the statistical sample. This is a data-quality finding, not a cipher breakthrough.
 
 The upstream repository itself contains important corrections: its current elimination ledger explicitly retracts the earlier claim that the cipher is proven information-theoretically unsolvable. It narrows the claim to “OTP-class”: a true external pad and some finite, short-seed-derived keystreams are not distinguished by the cited ciphertext statistics. We must not repeat the older stronger claim as established fact.
 
@@ -43,4 +43,4 @@ The upstream repository itself contains important corrections: its current elimi
 
 - This audits the transcription dataset's own indices; it does not independently verify every rune against the original page images.
 - It does not settle whether page 55 should be classified as unsolved, solved, or a numbering variant.
-- Next: compare the raw transcription's page delimiters, the 56-image onion7 inventory, and the page-level status / solved-page manifest. Do not silently drop page 55 to force a match.
+- Next: reconcile the zero-based file numbers with the one-based page labels in all future analysis, and use the explicit solved-page manifest rather than the stale per-record status fields.
