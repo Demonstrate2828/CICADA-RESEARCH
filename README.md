@@ -105,3 +105,8 @@ Tested mutual information between rune identity and line-initial/interior/final 
 ### EXP-022 — rune-specific line-edge enrichment
 
 Followed up EXP-021 by testing all 29 runes at line starts and ends, with family-wise correction across 58 comparisons. Two sets of 12,000 page-stratified permutations estimated per-rune null moments and the max-|Z| distribution. The largest deviation was rune index 28 (ᛠ / EA) at line starts: 38 observed vs 21.19 expected, z=3.798; max-statistic adjusted add-one p=0.01483. This is a statistical anomaly under the chosen null, not a decryption; independent image-level verification of line boundaries and rune readings is still required. See [report](experiments/EXP-022-rune-line-edge-enrichment.md) and [script](analysis/test_rune_line_edge_enrichment.mjs).
+
+
+### EXP-023 — visual spot-check of EA line starts
+
+Inspected six high-contribution original page scans (LP2 pages 17, 34, 37, 41, 43, 44; scans 34, 51, 54, 58, 60, 61). The visible line counts agree with the corpus segmentation, and 14 EA line-initial readings across these selected pages visually match the scans. This is partial, outcome-informed image-level corroboration, not an audit of all 38 occurrences or proof of intentional encoding. The canonical rune transcription in the image repository shares community lineage with other transcriptions; only the image reading is a separate check. See [EXP-023](experiments/EXP-023-visual-ea-line-start-audit.md).
