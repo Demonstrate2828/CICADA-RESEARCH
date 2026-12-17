@@ -63,3 +63,7 @@ Tested fixed rune-block widths 250, 500, 1,000 and 2,000 against 1,000 histogram
 ### EXP-013 — U86 gap-memory audit
 
 Tested gap autocorrelation at lags 1–10 against 1,000 histogram-preserving, exact-86-site surrogates following Round 44 B3's local-swap repair. Lag 1 remains unusual after max-statistic correction across ten lags: observed r=+0.38002, scan-adjusted empirical p=0.00500; a second 1,000-surrogate seed batch reproduced the scan p=0.00500. Lags 2–9 are not individually significant; this is a short-memory ordering anomaly under the tested null, not a decryption result. See [report](experiments/EXP-013-u86-gap-memory.md) and [script](analysis/test_u86_gap_memory.py).
+
+### EXP-014 — independent RNG cross-check for U86
+
+Re-ran the lag-1..10 gap-ACF scan with a separate JavaScript implementation and SplitMix32 RNG (1,000 histogram-preserving, exact-86-site surrogates using the Round 44 B3 repair structure). Observed lag-1 r=+0.38002; no surrogate reached the observed max-|ACF| across ten lags (add-one scan p=0.001 at 1,000-draw resolution). This reduces concern about an xorshift32-specific artifact, but does not rule out bias shared by the repair procedure. See [report](experiments/EXP-014-u86-independent-rng-check.md) and [script](analysis/verify_u86_splitmix.mjs).
