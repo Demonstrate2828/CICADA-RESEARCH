@@ -1,39 +1,39 @@
-lp2_page,scan,line_number,rune_offset,visual_status
-5,22,9,176,pending
-7,24,4,62,pending
-10,27,6,106,pending
-11,28,10,206,pending
-17,34,3,46,visually_checked
-17,34,7,136,visually_checked
-17,34,11,226,visually_checked
-18,35,1,0,pending
-18,35,4,67,pending
-19,36,4,67,pending
-24,41,11,225,pending
-26,43,4,65,pending
-27,44,6,98,pending
-28,45,10,208,pending
-30,47,3,42,pending
-30,47,7,130,pending
-31,48,9,180,pending
-34,51,5,89,visually_checked
-34,51,12,242,visually_checked
-37,54,3,43,visually_checked
-37,54,11,209,visually_checked
-38,55,11,208,pending
-40,57,2,19,pending
-41,58,1,0,visually_checked
-41,58,6,115,visually_checked
-41,58,11,226,visually_checked
-42,59,8,160,pending
-43,60,5,92,visually_checked
-43,60,8,159,visually_checked
-44,61,1,0,visually_checked
-44,61,12,252,visually_checked
-47,64,1,0,pending
-47,64,11,229,pending
-48,65,8,159,pending
-52,69,12,240,pending
-53,70,8,153,pending
-54,71,11,211,pending
-55,72,2,24,pending
+lp2_page,scan,line_number,rune_offset,visual_status,review_note
+5,22,9,176,image_checked,EA glyph visually matched at listed line start
+7,24,4,62,image_checked,EA glyph visually matched at listed line start
+10,27,6,106,image_checked,EA glyph visually matched at listed line start
+11,28,10,206,image_checked,EA glyph visually matched at listed line start
+17,34,3,46,image_checked,EA glyph visually matched at listed line start
+17,34,7,136,image_checked,EA glyph visually matched at listed line start
+17,34,11,226,image_checked,EA glyph visually matched at listed line start
+18,35,1,0,image_checked,EA glyph visually matched at listed line start
+18,35,4,67,image_checked,EA glyph visually matched at listed line start
+19,36,4,67,image_checked,EA glyph visually matched at listed line start
+24,41,11,225,image_checked,EA glyph visually matched at listed line start
+26,43,4,65,image_checked,EA glyph visually matched at listed line start
+27,44,6,98,image_checked,EA glyph visually matched at listed line start
+28,45,10,208,image_checked,EA glyph visually matched at listed line start
+30,47,3,42,image_checked,EA glyph visually matched at listed line start
+30,47,7,130,image_checked,EA glyph visually matched at listed line start
+31,48,9,180,image_checked,EA glyph visually matched at listed line start
+34,51,5,89,image_checked,EA glyph visually matched at listed line start
+34,51,12,242,image_checked,EA glyph visually matched at listed line start
+37,54,3,43,image_checked,EA glyph visually matched at listed line start
+37,54,11,209,image_checked,EA glyph visually matched at listed line start
+38,55,11,208,image_checked,EA glyph visually matched at listed line start
+40,57,2,19,image_checked,EA glyph visually matched at listed line start
+41,58,1,0,image_checked,EA glyph visually matched at listed line start
+41,58,6,115,image_checked,EA glyph visually matched at listed line start
+41,58,11,226,image_checked,EA glyph visually matched at listed line start
+42,59,8,160,image_checked,EA glyph visually matched at listed line start
+43,60,5,92,image_checked,EA glyph visually matched at listed line start
+43,60,8,159,image_checked,EA glyph visually matched at listed line start
+44,61,1,0,image_checked,EA glyph visually matched at listed line start
+44,61,12,252,image_checked,EA glyph visually matched at listed line start
+47,64,1,0,image_checked,EA glyph visually matched at listed line start
+47,64,11,229,image_checked,EA glyph visually matched at listed line start
+48,65,8,159,image_checked,EA glyph visually matched at listed line start
+52,69,12,240,image_checked,EA glyph visually matched at listed line start
+53,70,8,153,image_checked,EA glyph visually matched at listed line start
+54,71,11,211,image_checked,EA glyph visually matched at listed line start
+55,72,2,24,image_checked,EA glyph visually matched at listed line start
