@@ -113,3 +113,8 @@ Inspected six high-contribution original page scans (LP2 pages 17, 34, 37, 41, 4
 
 
 EXP-023 follow-up artifact: [EA line-start audit manifest](data/EA-LINE-START-AUDIT.csv) lists all 38 occurrences with LP2 page, scan, line number and rune offset; six pages (14 occurrences) are marked visually checked. Rebuild with [the manifest script](analysis/build_ea_line_start_audit.mjs) and the pinned PAGES.json source.
+
+
+### EXP-024 — complete first-pass EA image audit
+
+Visually inspected all 38 predicted EA line-initial sites against the corresponding scans: 38 matched, no visible mismatches recorded. This was an unblinded first-pass review by the same analyst, not independent second-reader adjudication. No transcription changes were made, so EXP-022 statistics are unchanged. The next validation must use randomized crops and a blinded second reader. See [EXP-024](experiments/EXP-024-complete-ea-image-audit.md) and the [updated audit manifest](data/EA-LINE-START-AUDIT.csv).
