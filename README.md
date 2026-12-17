@@ -80,3 +80,8 @@ A symmetric random-transposition chain over valid token sequences (fixed exact r
 ### EXP-017 — U86 page-boundary audit
 
 Re-examined the 86 doublet sites within the 55 rune-bearing page segments instead of treating the concatenated corpus as one continuous text. Of the 85 gaps, 41 cross page boundaries. The global lag-1 ACF (+0.38002) is based on 84 consecutive-gap pairs; only 21 consecutive-gap pairs remain when both gaps must lie wholly within the same page, and their pooled Pearson r is -0.04937. This is not a powered significance test, but it materially qualifies EXP-010 through EXP-016: the previously reported dependence is not established as page-local. A page-aware null preserving page-level constraints is required. See [report](experiments/EXP-017-u86-page-boundary-audit.md) and [script](analysis/audit_u86_page_boundaries.mjs).
+
+
+### EXP-018 — page-stratified U86 null
+
+Ran 5,000 page-independent token surrogates, preserving each of the 55 pages' exact rune histogram and exact doublet count. The observed pooled within-page lag-1 correlation is r=-0.04937 (21 pairs), with two-sided absolute-value empirical p=0.89202 under this exploratory null. This does not support a page-local version of the earlier global positive autocorrelation. The sampler is not proven uniform and power is low; see [report](experiments/EXP-018-u86-page-stratified-null.md) and [script](analysis/test_u86_page_stratified_null.mjs).
