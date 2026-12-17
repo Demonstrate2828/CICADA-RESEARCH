@@ -36,7 +36,7 @@ Independent, reproducible investigation of the Cicada 3301 puzzles, with emphasi
 - EXP-007 fetched the later image-adjudicated `payload_resolved.bin` and compared it byte-for-byte with our 256-byte input: all 256 bytes match (SHA-256 `3b9b07d9a26e6d55c432d94d2661fdff3c2b348daed06821f2bdb23184a4b290`). A descriptive low-six-bit audit found no obvious distributional signal; it is not a new cryptanalytic result.
 - EXP-006's I/l four-bin invariance is an arithmetic reproduction only; later upstream image adjudication resolves the relevant disputed glyphs. See EXP-007.
 - EXP-008 visually checked the first row on each of the three pp49–51 grid scans against the notebook cell dataset. This confirms limited scan/data ordering consistency only; it is not an independent 256-cell transcription.
-- EXP-009 identifies period-correct raw media/data candidates (notably 761.mp3 bytes and the 2013 Twitter hex stream) that a community inventory lists as not yet fed as LP2 keystreams. It is a protocol proposal only; it explicitly avoids repeating later tests of the 2013 ISO pads.
+- EXP-009 was corrected after checking later upstream rounds: 761.mp3 literal bytes and derived audio channels have already been tested under skip-aware instruments, but only sampled offset coverage for literal-byte reductions. A narrow dense-offset gap remains documented; the MP3 bytes were not available from the public repository path during this session, so no new sweep or decryption claim is made.
 - No plaintext or key has been discovered. The stale status metadata is a data-quality issue, not a cryptographic solve.
 
 ## First milestones
