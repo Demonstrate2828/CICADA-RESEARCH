@@ -59,3 +59,7 @@ Tested whether the U86 doublet-site rate can be summarized by one abrupt transit
 ### EXP-012 — U86 multiscale block-rate test
 
 Tested fixed rune-block widths 250, 500, 1,000 and 2,000 against 1,000 histogram-preserving, exact-86-site surrogates following Round 44 B3's `site_matched_shuffle` repair logic. No excess block-rate heterogeneity was detected: global scan-adjusted p=0.79021 for maximum standardized block deviation and p=0.36464 for maximum dispersion. This narrows the EXP-010 interpretation: gap-order dependence is present, but coarse fixed-width block counts do not show corresponding rate overdispersion. See [report](experiments/EXP-012-u86-multiscale-rate.md) and [script](analysis/test_u86_multiscale_rate.py). The script requires the upstream rune corpus; its xorshift32 RNG is deterministic but differs from CPython's RNG.
+
+### EXP-013 — U86 gap-memory audit
+
+Tested gap autocorrelation at lags 1–10 against 1,000 histogram-preserving, exact-86-site surrogates following Round 44 B3's local-swap repair. Lag 1 remains unusual after max-statistic correction across ten lags: observed r=+0.38002, scan-adjusted empirical p=0.00500. Lags 2–9 are not individually significant; this is a short-memory ordering anomaly under the tested null, not a decryption result. See [report](experiments/EXP-013-u86-gap-memory.md) and [script](analysis/test_u86_gap_memory.py).
