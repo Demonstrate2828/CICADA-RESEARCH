@@ -75,3 +75,8 @@ Constructed 300 alternative surrogates preserving the exact 29-rune histogram an
 ### EXP-016 — MCMC token-permutation null for U86
 
 A symmetric random-transposition chain over valid token sequences (fixed exact rune histogram, 86 doublet tokens, and fixed per-rune pair counts) was run for 5,000,000 proposals. The observed lag-1 gap ACF (+0.38002) remained unusual; scan-adjusted add-one empirical p=0.01493 across lags 1–10 (2/200 samples). This avoids Round 44 local-swap repair, but remains conditional on one pair-count vector and one finite chain; connectivity/convergence are not proven. See [report](experiments/EXP-016-u86-token-mcmc.md) and [script](analysis/test_u86_token_mcmc.mjs).
+
+
+### EXP-017 — U86 page-boundary audit
+
+Re-examined the 86 doublet sites within the 55 rune-bearing page segments instead of treating the concatenated corpus as one continuous text. Of the 85 gaps, 41 cross page boundaries. The global lag-1 ACF (+0.38002) is based on 84 consecutive-gap pairs; only 21 consecutive-gap pairs remain when both gaps must lie wholly within the same page, and their pooled Pearson r is -0.04937. This is not a powered significance test, but it materially qualifies EXP-010 through EXP-016: the previously reported dependence is not established as page-local. A page-aware null preserving page-level constraints is required. See [report](experiments/EXP-017-u86-page-boundary-audit.md) and [script](analysis/audit_u86_page_boundaries.mjs).
