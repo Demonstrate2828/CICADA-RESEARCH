@@ -51,3 +51,7 @@ Independent, reproducible investigation of the Cicada 3301 puzzles, with emphasi
 ## Citing this work
 
 When reporting a finding, cite the relevant file, commit, source artifact, and experiment ID. Distinguish an exact reproduction of prior work from an original result.
+
+### EXP-011 — U86 single-change-point scan
+
+Tested whether the U86 doublet-site rate can be summarized by one abrupt transition. A 479-cut scan (minimum segment 500 runes) with 20,000 fixed-seed conditional-uniform site-position surrogates found no significant single changepoint: best cut 4,575, rates 21/4,575 vs 65/8,381, scan-adjusted p=0.40563. This does not explain away EXP-010's gap autocorrelation; it only weakens the simple one-step regime hypothesis. See [report](experiments/EXP-011-u86-change-point-scan.md) and [script](analysis/scan_u86_change_point.py). Null limitation: this diagnostic uses uniform distinct positions, not upstream `site_matched_shuffle`.
