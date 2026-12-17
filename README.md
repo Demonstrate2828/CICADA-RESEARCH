@@ -27,6 +27,7 @@ Independent, reproducible investigation of the Cicada 3301 puzzles, with emphasi
 - A small standard-library statistics tool is available at `analysis/rune_stats.py`.
 - EXP-002 records a limited visual spot-check of the first LP2 page image against the transcription; it is not a full independent transcription.
 - EXP-003 directly compared the 2015 and current 13,136-rune transcriptions: exact match after three documented Unicode alias normalizations. They are not independent witnesses.
+- `analysis/compare_transcriptions.py` reproduces the rune-stream comparison using only Python's standard library.
 - No plaintext or key has been discovered. The stale status metadata is a data-quality issue, not a cryptographic solve.
 
 ## First milestones
