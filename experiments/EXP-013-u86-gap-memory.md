@@ -89,3 +89,18 @@ running.
 - The next useful test is a preregistered conditional model: does the next gap depend on the
   previous gap after controlling for local rune frequencies, page/segment boundaries, and
   the exact surrogate construction?
+
+## Robustness check: second seed batch
+
+A second batch of 1,000 surrogates was run with the same xorshift32 implementation and
+same repair procedure, using seeds 500001..501000 (separate from the primary batch).
+The observed lag-1 correlation remained +0.38002. In this second null batch, lag-1
+correlation had mean -0.01623, median -0.02255, and central 95% interval
+[-0.22139, +0.21603]. The two-sided add-one empirical p-value for |lag-1 r| was
+0.00100. The max-|r| scan-adjusted add-one p-value across lags 1..10 was 0.00500.
+
+This is a direct check of whether the exact-86-site repair routinely manufactures a
+positive lag-1 correlation of the observed size: in these two batches it does not.
+It is not a fully independent RNG/implementation replication; both batches use the
+same xorshift32 algorithm and same repair code. A CPython random.Random reproduction
+would be a useful further cross-check.
