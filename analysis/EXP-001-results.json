@@ -1,0 +1,35 @@
+{
+  "experiment_id": "EXP-001",
+  "retrieved_utc_date": "2026-12-17",
+  "source_repository": "https://github.com/Dukotah/cicada3301",
+  "source_commit": "055e8d0ffcdfd777a3c65fbe62699649ed065447",
+  "source_blob_sha": "546568eb018d8cbf511376f920ef43dd50f3a20f",
+  "alphabet_size": 29,
+  "selections": [
+    {
+      "page_ids": "0-54 inclusive",
+      "page_count": 55,
+      "symbols": 12956,
+      "ioc_times_29": 0.999873538070665,
+      "adjacent_equal_count": 86,
+      "adjacent_equal_rate": 0.00663836356619066,
+      "shannon_entropy_bits": 4.856503613708271
+    },
+    {
+      "page_ids": "0-55 inclusive",
+      "page_count": 56,
+      "symbols": 13041,
+      "ioc_times_29": 0.9998190463959112,
+      "adjacent_equal_count": 88,
+      "adjacent_equal_rate": 0.006748466257668712,
+      "shannon_entropy_bits": 4.856551292562505
+    }
+  ],
+  "resolved_page_mapping": {
+    "0-54": "unsolved LP2 corpus according to upstream SOLVED-PAGES.json and corpus/INVENTORY.md",
+    "55": "AN END, 85 runes",
+    "56": "PARABLE, 95 runes"
+  },
+  "interpretation": "The 12,956-symbol sample is consistent with the clarified upstream inventory. The JSON page status fields are stale; use the solved-page manifest and inventory.",
+  "not_a_finding": "No plaintext, key, or new cipher method was discovered."
+}
