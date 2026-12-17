@@ -27,3 +27,11 @@
 - Distinguish original puzzle artifacts from community transcriptions and analysis.
 - Do not infer a license for puzzle images or transcriptions from the upstream code license.
 - A claim in a solver repository is a lead until independently reproduced.
+
+## S-004 — LP2 page image, first page of the second part
+- **URL:** https://github.com/krisyotam/cicada3301/blob/main/liber-primus/pages/17.jpg
+- **Repository:** krisyotam/cicada3301
+- **Path:** liber-primus/pages/17.jpg
+- **Git blob SHA:** abab573f7a3786f46fe4fab17d5f2dcf2476136b
+- **Type:** Community-hosted copy of a Liber Primus page image; not the original hosting endpoint.
+- **Use:** Limited visual spot-check in EXP-002. Do not treat this one-page check as an independent full transcription.
