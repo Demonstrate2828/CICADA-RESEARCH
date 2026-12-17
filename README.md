@@ -100,3 +100,8 @@ Tested mutual information between ordered adjacent-rune pair identity and whethe
 ### EXP-021 — rune identity versus line position
 
 Tested mutual information between rune identity and line-initial/interior/final position across 55 unsolved pages (12,956 runes, 594 lines). 5,000 page-stratified permutations preserved each page's rune histogram and line layout. Observed MI=0.00614144 bits versus null mean 0.00314595; no permutation reached the observed statistic (upper-tail add-one p=0.000200). This is a positive structural signal under the tested null, not a decryption; independent image/transcription replication is needed. See [report](experiments/EXP-021-rune-line-position.md) and [script](analysis/test_rune_line_position.mjs).
+
+
+### EXP-022 — rune-specific line-edge enrichment
+
+Followed up EXP-021 by testing all 29 runes at line starts and ends, with family-wise correction across 58 comparisons. Two sets of 12,000 page-stratified permutations estimated per-rune null moments and the max-|Z| distribution. The largest deviation was rune index 28 (ᛠ / EA) at line starts: 38 observed vs 21.19 expected, z=3.798; max-statistic adjusted add-one p=0.01483. This is a statistical anomaly under the chosen null, not a decryption; independent image-level verification of line boundaries and rune readings is still required. See [report](experiments/EXP-022-rune-line-edge-enrichment.md) and [script](analysis/test_rune_line_edge_enrichment.mjs).
