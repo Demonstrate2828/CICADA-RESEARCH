@@ -71,3 +71,7 @@ Re-ran the lag-1..10 gap-ACF scan with a separate JavaScript implementation and 
 ### EXP-015 — direct-token U86 null (no Round 44 repair)
 
 Constructed 300 alternative surrogates preserving the exact 29-rune histogram and exactly 86 non-overlapping doublet blocks, using randomized feasible token ordering rather than Round 44 local-swap repair. The observed max-|ACF| across lags 1–10 was exceeded by 2/300 surrogates (add-one scan p=0.00997). This is exploratory: the greedy sampler is not proven uniform and page boundaries are not preserved. See [report](experiments/EXP-015-u86-direct-token-null.md) and [script](analysis/test_u86_direct_token_null.mjs).
+
+### EXP-016 — MCMC token-permutation null for U86
+
+A symmetric random-transposition chain over valid token sequences (fixed exact rune histogram, 86 doublet tokens, and fixed per-rune pair counts) was run for 5,000,000 proposals. The observed lag-1 gap ACF (+0.38002) remained unusual; scan-adjusted add-one empirical p=0.01493 across lags 1–10 (2/200 samples). This avoids Round 44 local-swap repair, but remains conditional on one pair-count vector and one finite chain; connectivity/convergence are not proven. See [report](experiments/EXP-016-u86-token-mcmc.md) and [script](analysis/test_u86_token_mcmc.mjs).
