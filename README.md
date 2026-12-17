@@ -95,3 +95,8 @@ Tested whether rune identity is associated with initial, interior, final, or sin
 ### EXP-020 — adjacent rune pairs at word boundaries
 
 Tested mutual information between ordered adjacent-rune pair identity and whether the adjacency crosses a word boundary. Across 12,901 pairs on 55 unsolved pages, observed MI=0.05036792 bits versus page-stratified null mean 0.05094539; two-sided add-one p=0.82224 (5,000 permutations preserving each page's rune histogram and word lengths). No unusual boundary-specific pair association was detected under this null. See [report](experiments/EXP-020-rune-boundary-pairs.md) and [script](analysis/test_rune_boundary_pairs.mjs).
+
+
+### EXP-021 — rune identity versus line position
+
+Tested mutual information between rune identity and line-initial/interior/final position across 55 unsolved pages (12,956 runes, 594 lines). 5,000 page-stratified permutations preserved each page's rune histogram and line layout. Observed MI=0.00614144 bits versus null mean 0.00314595; no permutation reached the observed statistic (upper-tail add-one p=0.000200). This is a positive structural signal under the tested null, not a decryption; independent image/transcription replication is needed. See [report](experiments/EXP-021-rune-line-position.md) and [script](analysis/test_rune_line_position.mjs).
