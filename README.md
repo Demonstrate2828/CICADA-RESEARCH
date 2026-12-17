@@ -33,6 +33,8 @@ Independent, reproducible investigation of the Cicada 3301 puzzles, with emphasi
 - `analysis/inspect_grid_payload.py` checks a local copy of the published 256-byte hex payload.
 - EXP-006 exhaustively enumerates all 256 I/l assignments for the eight reported ambiguous cells on LP2 pages 49–50. Their four-bin (64-byte) labels are invariant; this does not resolve the glyphs or test lower-bit structure.
 - `analysis/check_grid_il_invariance.py` reproduces the arithmetic check with Python's standard library.
+- EXP-007 fetched the later image-adjudicated `payload_resolved.bin` and compared it byte-for-byte with our 256-byte input: all 256 bytes match (SHA-256 `3b9b07d9a26e6d55c432d94d2661fdff3c2b348daed06821f2bdb23184a4b290`). A descriptive low-six-bit audit found no obvious distributional signal; it is not a new cryptanalytic result.
+- EXP-006's I/l four-bin invariance is an arithmetic reproduction only; later upstream image adjudication resolves the relevant disputed glyphs. See EXP-007.
 - No plaintext or key has been discovered. The stale status metadata is a data-quality issue, not a cryptographic solve.
 
 ## First milestones
