@@ -37,6 +37,7 @@ Independent, reproducible investigation of the Cicada 3301 puzzles, with emphasi
 - EXP-006's I/l four-bin invariance is an arithmetic reproduction only; later upstream image adjudication resolves the relevant disputed glyphs. See EXP-007.
 - EXP-008 visually checked the first row on each of the three pp49–51 grid scans against the notebook cell dataset. This confirms limited scan/data ordering consistency only; it is not an independent 256-cell transcription.
 - EXP-009 was corrected after checking later upstream rounds: 761.mp3 literal bytes and derived audio channels have already been tested under skip-aware instruments, but only sampled offset coverage for literal-byte reductions. A narrow dense-offset gap remains documented; the MP3 bytes were not available from the public repository path during this session, so no new sweep or decryption claim is made.
+- EXP-010 independently reproduces the Round 44 U86 gap lag-1 autocorrelation from its published 85-value vector (Pearson +0.38002; Spearman +0.26805), checks leave-one-pair-out robustness, and adds a fixed-seed 200,000-draw permutation sensitivity test (p=0.00044). This is a descriptive confirmation, not a plaintext/key result; its null differs from the upstream site-matched null.
 - No plaintext or key has been discovered. The stale status metadata is a data-quality issue, not a cryptographic solve.
 
 ## First milestones
